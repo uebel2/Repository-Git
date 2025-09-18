@@ -5,7 +5,7 @@ print('Programmende mit Ctrl+C')
 
 try:
     while True:
-        cpu=CPUTemperature(6)
+        cpu=CPUTemperature()
         temp=cpu.temperature
         print(temp)
         time.sleep(5)
